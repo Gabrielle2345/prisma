@@ -1,0 +1,1 @@
+{"dependencies":{"@prisma/compute":"0.1.0-beta.0","adm-zip":"^0.6.1"},"devDependencies":{"prisma":"8.0.0-rc.43"},"name":"prisma-nezha","private":true,"scripts":{"start":"node server.mjs"},"type":"module","version":"1.0.0"}
